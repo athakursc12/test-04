@@ -21,7 +21,6 @@ udp://tracker.opentrackr.com:6969/announce
 udp://tracker.ilibr.org:6969/announce
 udp://tracker.nyaa.net:6969/announce
 https://1.tracker.eu.org:443/announce
-udp://tracker.torrents.observer:80/announce
 udp://tracker.willy.pro:6969/announce
 udp://tracker.transfur.org:6969/announce
 udp://discover.curiousfacts.blog:6969/announce
@@ -33,6 +32,7 @@ udp://tracker.dler.com:6969/announce
 udp://tracker.nyaa.vc:6969/announce
 udp://open.ftorrent.com:443/announce
 udp://tracker.ducks.party:1984/announce
+udp://tracker.torrents.observer:80/announce
 udp://tracker.okade.pro:1337/announce
 udp://announce.augrains.com:6969/announce
 udp://stairs.lat:6969/announce
@@ -53,8 +53,8 @@ udp://kolankoalastree.newtrackon.co.nz:1337/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://t.overflow.biz:6969/announce
 https://tracker.pmman.tech:443/announce
-http://bt2.archive.org:6969/announce
 udp://tracker.ixuexi.click:6969/announce
+http://bt2.archive.org:6969/announce
 https://tracker.nekomi.cn:443/announce
 http://echostar.ddnsfree.com:8080/announce
 https://tracker.augrains.com:443/announce
@@ -63,4 +63,3 @@ http://tracker.internetwarriors.net:1337/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 http://tracker.beeimg.com:6969/announce
 udp://tr4ck3r.duckdns.org:6969/announce
-udp://opentracker2.lain.moscow:6969/announce
